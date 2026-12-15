@@ -1,0 +1,1 @@
+Analisi quantitativa in MATLAB su dati di mercato per verificare l'assenza di arbitraggio, stimare la volatility smile e la densità risk-neutral, fare simulazioni Monte Carlo, applicare modelli di volatilità e tassi Euribor/OIS, valutare il rischio di credito dei CDS, prezzare bond callable credit-sensitive e un derivato esotico multi-indice.
